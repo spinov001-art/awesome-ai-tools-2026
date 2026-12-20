@@ -169,6 +169,7 @@
 - [Jan](https://jan.ai) — Open-source ChatGPT alternative (local)
 - [Weights & Biases](https://wandb.ai) — ML experiment tracking
 - [MLflow](https://mlflow.org) — ML lifecycle platform (open-source)
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway in Go (Kratos) and React, with OpenAI- and Anthropic-compatible APIs, upstream key-pool failover, rate limits, and prepaid usage billing
 
 ## AI Safety & Evaluation
 
