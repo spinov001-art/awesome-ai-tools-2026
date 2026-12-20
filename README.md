@@ -38,6 +38,7 @@
 - [AI21 Labs](https://ai21.com) — Jamba — hybrid SSM-Transformer models
 - [Perplexity](https://perplexity.ai) — AI search with real-time web access
 - [Together AI](https://together.ai) — Fast inference for open models
+- [SealedIn](https://sealedin.ai) — Privacy-focused AI router with no account or registration, uncensored models and abliterated routes; free MCP discovery and prepaid inference.
 
 ## AI Coding Assistants
 
