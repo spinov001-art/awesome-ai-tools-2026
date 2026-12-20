@@ -129,6 +129,7 @@
 - [Suno](https://suno.ai) — AI music generation
 - [Udio](https://udio.com) — AI music creation
 - [AssemblyAI](https://assemblyai.com) — Speech-to-text API
+- [ReMynd](https://remyndai.com) — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support
 
 ## AI Search
 
