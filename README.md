@@ -37,6 +37,7 @@
 - [Cohere](https://cohere.com) — Enterprise LLMs with RAG focus
 - [AI21 Labs](https://ai21.com) — Jamba — hybrid SSM-Transformer models
 - [Perplexity](https://perplexity.ai) — AI search with real-time web access
+- [Seb AI](https://sebaioffical.lovable.app) — Free AI chat assistant with S-series models and an API, no sign-up needed.
 - [Together AI](https://together.ai) — Fast inference for open models
 
 ## AI Coding Assistants
