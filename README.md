@@ -119,6 +119,7 @@
 - [HeyGen](https://heygen.com) — AI video avatars and presenters
 - [Synthesia](https://synthesia.io) — AI video generation for business
 - [Luma Dream Machine](https://lumalabs.ai) — Text and image to video
+- [LobbyClip](https://www.lobbyclip.com/) — Turns two photos into short duo videos for friends, couples and pets; paid one-time generation with a limited conditional trial.
 
 ## Audio & Speech
 
