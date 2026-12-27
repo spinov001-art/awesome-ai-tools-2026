@@ -155,6 +155,7 @@
 - [MindsDB](https://mindsdb.com) — AI tables in databases
 - [Hex](https://hex.tech) — AI-powered data workspace
 - [Deepnote](https://deepnote.com) — AI notebooks for data teams
+- [Shuka Planet (数卡星球)](https://shukaplanet.com) — AI subscription price-comparison data (ChatGPT Plus/Claude/Gemini) with free JSON API and cost calculator, no signup
 
 ## AI Infrastructure
 
