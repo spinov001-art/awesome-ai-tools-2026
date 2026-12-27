@@ -147,6 +147,7 @@
 - [Grammarly](https://grammarly.com) — AI writing assistant
 - [Notion AI](https://notion.so) — AI-powered workspace
 - [Lex](https://lex.page) — AI writing tool with inline suggestions
+- [Sofia](https://www.sofia-post.com/en) — Social caption writing from photos with review and scheduling in WhatsApp
 
 ## AI for Data
 
