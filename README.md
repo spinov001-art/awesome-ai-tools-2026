@@ -174,6 +174,7 @@
 
 - [LangSmith](https://smith.langchain.com) — LLM observability and evaluation
 - [Braintrust](https://braintrust.dev) — LLM evaluation and monitoring
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) — Compare recorded observations across successive n8n missions.
 - [Promptfoo](https://promptfoo.dev) — Open-source LLM testing
 - [Giskard](https://giskard.ai) — AI quality and testing framework
 - [Guardrails AI](https://guardrailsai.com) — LLM output validation
