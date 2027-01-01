@@ -138,6 +138,7 @@
 - [Tavily](https://tavily.com) — Search API built for AI agents
 - [SerpAPI](https://serpapi.com) — Google search results API
 - [Kagi](https://kagi.com) — Premium search with AI summaries
+- [Altworthy MCP](https://altworthy.com/agents) — Find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources.
 
 ## AI Writing
 
