@@ -119,6 +119,7 @@
 - [HeyGen](https://heygen.com) — AI video avatars and presenters
 - [Synthesia](https://synthesia.io) — AI video generation for business
 - [Luma Dream Machine](https://lumalabs.ai) — Text and image to video
+- [GenPlenty](https://genplenty.com/) — Animate uploaded or generated stills with motion prompts
 
 ## Audio & Speech
 
